@@ -6,6 +6,10 @@
 
 ###
 
+<img data-importer="image" align="right" height="150" src="https://media1.tenor.com/m/pqLcEORkjWwAAAAC/angry-birds.gif"  />
+
+###
+
 <div data-importer="socials" align="left">
   <a href="https://www.youtube.com/@Alexus_2000" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
@@ -17,10 +21,6 @@
     <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="telegram logo"  />
   </a>
 </div>
-
-###
-
-<img data-importer="image" align="right" height="150" src="https://media1.tenor.com/m/pqLcEORkjWwAAAAC/angry-birds.gif"  />
 
 ###
 
