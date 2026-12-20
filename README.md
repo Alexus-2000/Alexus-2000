@@ -2,7 +2,7 @@
 
 ###
 
-<p data-importer="text" align="left">Estudiante de <strong>ASIR</strong>strong> en España - sobreviviendo a redes y bases de datos como si fueran el jefe final.<br><br>- 🛠️ <strong>Que hago:</strong>strong> software, hardware, VS Code y experimentos con IA.<br>- 📦 <strong>Que hay aquí:</strong>strong> pruebas y repos en construcción.<br>- 💬 <strong>Hablamos:</strong>strong> Discord y Telegram.</p>
+<p data-importer="text" align="left">Estudiante de <strong>ASIR</strong> en España - sobreviviendo a redes y bases de datos como si fueran el jefe final.<br><br>- 🛠️ <strong>Que hago:</strong> software, hardware, VS Code y experimentos con IA.<br>- 📦 <strong>Que hay aquí:</strong> pruebas y repos en construcción.<br>- 💬 <strong>Hablamos:</strong> Discord y Telegram.</p>
 
 ###
 
